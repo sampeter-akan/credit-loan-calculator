@@ -67,7 +67,7 @@ This project is designed to demonstrate best practices in modern software engine
 ---
 
 ## CI/CD Pipeline (Jenkins)
-- **Source Control:** GitHub (private repository)
+- **Source Control:** GitHub (public repository)
 - **Continuous Integration:** Jenkins pulls code from GitHub on every push to `main`.
 - **Pipeline Steps:**
    1. **Checkout:** Jenkins pulls the latest code from GitHub.
@@ -139,7 +139,7 @@ Replace the commit message with a description of your changes as needed.
 ---
 
 ## Notes for Assessors
-- The repository is private for academic integrity.
+- The repository was kept private for academic integrity during assessment and is now public.
 - All build, test, and CI/CD steps are fully automated and reproducible.
 - The project demonstrates best practices in build automation, testing, and DevOps for a Java web application.
 

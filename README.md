@@ -5,7 +5,7 @@ This project is designed to demonstrate best practices in modern software engine
 
 ### 1. Plan Development and Agile Collaboration
 - **Agile Workflow:** The project uses an iterative, incremental approach with clear task breakdowns and regular feedback cycles.
-- **Version Control:** All code is managed in a private GitHub repository, supporting collaboration, code review, and traceability.
+- **Version Control:** All code is managed in a public GitHub repository, supporting collaboration, code review, and traceability.
 - **Documentation:** The README and in-code comments provide clear guidance for contributors and users.
 
 ### 2. Continuous Integration and Testing
@@ -23,7 +23,7 @@ This project is designed to demonstrate best practices in modern software engine
 - **Secure Development:** No secrets or sensitive data are committed to the repository.
 - **Environment Variables:** Credentials and secrets are managed outside of code, using environment variables or CI/CD secret stores.
 - **Dependency Management:** Maven ensures dependencies are up-to-date and free from known vulnerabilities (with tools like Dependabot).
-- **Access Control:** The repository and Jenkins are private and access-controlled.
+- **Access Control:** I host and administer the Jenkins server locally, with external connectivity through an ngrok tunnel and authenticated access for authorized users.
 - **Security Documentation:** Security practices are documented in the README and (optionally) a SECURITY.md file.
 
 ### 5. Monitoring and Logging

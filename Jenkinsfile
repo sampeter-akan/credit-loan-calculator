@@ -1,10 +1,3 @@
-        stage('Deploy') {
-            script {
-                if (env.BRANCH_NAME == 'main' || env.GIT_BRANCH == 'main') {
-                    sh 'mkdir -p /tmp/credit-loan-deploy && cp -r * /tmp/credit-loan-deploy/'
-                }
-            }
-        }
 pipeline {
     agent any
 
@@ -44,6 +37,16 @@ pipeline {
         stage('Archive Logs') {
             steps {
                 archiveArtifacts artifacts: '**/target/*.log', allowEmptyArchive: true
+            }
+        }
+
+        stage('Deploy') {
+            steps {
+                script {
+                    if (env.BRANCH_NAME == 'main' || env.GIT_BRANCH == 'main') {
+                        sh 'mkdir -p /tmp/credit-loan-deploy && cp -r * /tmp/credit-loan-deploy/'
+                    }
+                }
             }
         }
 

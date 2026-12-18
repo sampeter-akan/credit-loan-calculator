@@ -81,6 +81,18 @@ This project is designed to demonstrate best practices in modern software engine
    6. **Deploy:** Copies all project files to `/tmp/credit-loan-deploy` on the Jenkins server (local deployment for demonstration).
 - **Automation:** All steps are defined in the `Jenkinsfile` at the project root.
 
+### CI/CD architecture
+
+![Illustrative CI/CD architecture](docs/images/design-architecture-clc-ci.webp)
+
+The Contoso-labelled diagram illustrates the GitHub webhook, Jenkins build, Maven and Selenium tests, and intended local deployment step.
+
+### Jenkins build and application
+
+![Jenkins build 32 and calculator example](docs/images/credit-loan-calculator-ci.webp)
+
+Jenkins build #32 is shown alongside the calculator before and after entering sample inputs.
+
 ---
 
 ## Logging and Monitoring
